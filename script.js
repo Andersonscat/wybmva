@@ -53,11 +53,6 @@ let celebrationTimeout;
 let yesUnlocked = false; // Always start locked
 let gameFinished = localStorage.getItem('gameFinished') === 'true';
 
-// Update subtitle if already passed the whole journey
-if (gameFinished) {
-    subtitle.textContent = "ВАААААА \\(//∇//)\\ ";
-}
-
 // Helper to switch screens robustly
 function showScreen(screenId) {
     const screens = document.querySelectorAll('.screen');
