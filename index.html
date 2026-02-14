@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Будешь моей валентинкой?</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="bg-hearts"></div>
+    <div class="container">
+        <div id="question-screen" class="screen active">
+            <div class="card">
+                <div class="gif-container">
+                    <img id="main-gif" src="mochi-initial.gif" alt="Begging" class="main-gif">
+                </div>
+                
+                <h1 class="title">do you wanna be my valentine?</h1>
+                <p class="subtitle">Тут без вариантов 🫶🏻</p>
+                
+                <div class="buttons-container">
+                    <button id="yes-btn" class="btn btn-yes">Да</button>
+                    <button id="no-btn" class="btn btn-no">Нет</button>
+                </div>
+            </div>
+        </div>
+        
+        <div id="celebration-screen" class="screen">
+            <h1 class="celebration-title">Прекрасный выбор!</h1>
+            
+            <div class="gif-container">
+                <img src="mochi-celebration.gif" alt="Happy" class="main-gif">
+            </div>
+            
+            <p class="celebration-text">Я ни на секунду не сомневался в вашем решении! Спасибо, что сделали этот день особенным 🫶🏻</p>
+            
+            <div class="buttons-container">
+                <button id="continue-btn" class="btn btn-yes">Далее</button>
+            </div>
+        </div>
+
+        <div id="gift-selection-screen" class="screen">
+            <h1 class="title">Ой, смотрите, кажется это письмо вам!</h1>
+            <div class="gif-container">
+                <img id="gift-gif" src="mochi-initial.gif" alt="Gift Choice" class="main-gif">
+            </div>
+            <div class="gift-items-container">
+                <div class="gift-item-wrapper" id="letter-btn">
+                    <div class="envelope-container">
+                        <div class="ultra-envelope">
+                            <div class="envelope-back"></div>
+                            <div class="envelope-recipient">
+                                <div>To: Anna</div>
+                                <div style="margin-top: 0.2rem;">From: Assylzhan</div>
+                            </div>
+                            <div class="envelope-paper">
+                                <div class="letter-content">
+                                    <p class="letter-text">Happy Valentine's Day</p>
+                                    <div class="letter-heart">❤️</div>
+                                </div>
+                            </div>
+                            <div class="envelope-left"></div>
+                            <div class="envelope-right"></div>
+                            <div class="envelope-bottom"></div>
+                            <div class="envelope-top"></div>
+                        </div>
+                        <div class="envelope-shadow"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="story-screen" class="screen">
+            <div class="card">
+                <div class="gif-container">
+                    <img id="story-gif" src="" alt="Story" class="main-gif">
+                </div>
+                <p id="story-text" class="subtitle"></p>
+                <div class="buttons-container">
+                    <button id="next-story-btn" class="btn btn-yes">Далее</button>
+                </div>
+            </div>
+        </div>
+
+        <div id="hug-screen" class="screen">
+            <div class="card">
+                <div class="gif-container">
+                    <img src="hug.gif" alt="Hug" class="main-gif">
+                </div>
+                <p id="hug-text" class="subtitle" style="font-size: 1.4rem; color: #4a1c32;">И когда мы с вами увидимся, то обязательно крепко-крепко с вами обнимемся!!! 🫂</p>
+                <div class="buttons-container">
+                    <button id="restart-btn" class="btn btn-yes" style="display: none;">Это вам!</button>
+                </div>
+            </div>
+        </div>
+
+        <div id="final-screen" class="screen">
+            <div class="card" style="text-align: center; display: flex; flex-direction: column; align-items: center;">
+                <div class="gif-container">
+                    <img src="peach-goma.gif" alt="Peach Goma" class="main-gif" style="max-width: 400px; width: 100%;">
+                </div>
+                <div class="buttons-container">
+                    <button id="final-restart-btn" class="btn btn-yes" style="display: none;">В начало</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <canvas id="confetti-canvas"></canvas>
+    
+    <script src="confetti.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
